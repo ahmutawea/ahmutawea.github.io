@@ -3,12 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>الرئيسية والدعم | مذكراتي</title>
 <meta name="description" content="مذكراتي — مذكرات ومراجعات واختبارات لجميع المراحل الدراسية في الكويت">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#071A28;--burg:#8A2348;--gold:#D9AB45;--bg:#F3F5F7;--text:#18202A;--muted:#55616C;--border:#DCE3E8}
+:root{color-scheme:light dark;--navy:#071A28;--burg:#8A2348;--gold:#D9AB45;--bg:#F3F5F7;--text:#18202A;--muted:#55616C;--border:#DCE3E8}
 *{box-sizing:border-box}
 body{margin:0;font-family:'Tajawal',Tahoma,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.9;font-size:17px}
 header{background:linear-gradient(180deg,#0A2638,var(--navy));color:#fff;padding:28px 20px 34px;text-align:center;border-radius:0 0 28px 28px}
@@ -20,7 +21,7 @@ nav a{color:#fff;text-decoration:none;font-size:14px;padding:6px 14px;border:1px
 nav a.active,nav a:hover{background:var(--burg);border-color:var(--burg)}
 main{max-width:760px;margin:-14px auto 0;padding:0 16px 40px}
 .card{background:#fff;border:1px solid var(--border);border-radius:20px;padding:26px 24px;margin-top:22px;box-shadow:0 4px 14px rgba(0,0,0,.05)}
-h1{font-size:26px;margin:0 0 4px}
+h1{font-size:26px;margin:0 0 4px;color:var(--text)}
 h2{font-size:19px;margin:26px 0 6px;color:var(--burg)}
 p,li{color:var(--muted)}
 .updated{font-size:14px;color:#8A949C;margin-bottom:10px}
@@ -28,6 +29,15 @@ p,li{color:var(--muted)}
 .note{background:var(--bg);border-radius:12px;padding:14px 16px;margin-top:14px}
 footer{text-align:center;color:#8A949C;font-size:13px;padding:20px}
 a{color:var(--burg)}
+
+@media (prefers-color-scheme: dark){
+:root{--bg:#0B1F2E;--text:#F7FAFC;--muted:#B9C8D2;--border:#2C4A5E}
+.card{background:#123A50;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+h2,a{color:#D9AB45}
+.note{background:#0E2A3D}
+.updated,footer{color:#8FA3B1}
+header{border-bottom:1px solid #1C3A4E}
+}
 </style>
 </head>
 <body>
